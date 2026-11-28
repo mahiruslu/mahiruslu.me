@@ -29,6 +29,18 @@ export type Project = {
 
 const projectList: Project[] = [
   {
+    slug: "marifet",
+    name: "Marifet",
+    type: "Mobile App",
+    year: "2026",
+    description:
+      "Short lessons in 17 repair and craft skills, from sewing a hem to soldering a joint. Learners photograph their work to get feedback on a specific step.",
+    tags: ["education", "crafts", "diy"],
+    technologies: ["React Native", "Expo", "TypeScript", "Supabase"],
+    links: [{ label: "Website", href: "https://marifet.mahiruslu.com/en" }],
+    source: "private",
+  },
+  {
     slug: "nimbo",
     name: "Nimbo World",
     type: "Mobile App",
@@ -380,6 +392,18 @@ const projectList: Project[] = [
  * descriptions and timeline above; add screenshots via `images`.
  */
 const caseStudies: Record<string, CaseStudy> = {
+  marifet: {
+    titleDescription: "DIY and craft lessons with photo feedback",
+    summary:
+      "Marifet teaches hands-on skills through small projects. A learner can sew a hem, photograph the stitching, and see where it needs another pass.",
+    role: "Independent app developer",
+    highlights: [
+      "Each of the 17 skills has beginner, intermediate, and advanced paths, with a tool and materials list for each path.",
+      "Photo checkpoints use the current lesson’s checklist to mark details on the learner’s work, such as a dropped stitch or a crooked wall anchor.",
+      "Learners can ask the in-app assistant about the step they’re working on. Its answers draw on reviewed lesson material.",
+    ],
+    stack: ["React Native", "Expo", "TypeScript", "Supabase"],
+  },
   nimbo: {
     titleDescription: "Turkish and English learning games for kids",
     summary:
@@ -465,7 +489,7 @@ export const caseStudyProjects = projects.filter(
     project.caseStudy !== undefined,
 );
 
-const featuredSlugs = ["nimbo", "bulgu", "kadraj", "swallet-samsung", "besiktas-jk-mobile"];
+const featuredSlugs = ["marifet", "nimbo", "bulgu", "kadraj", "swallet-samsung", "besiktas-jk-mobile"];
 
 export const featuredProjects = featuredSlugs.map((slug) => {
   const project = caseStudyProjects.find((item) => item.slug === slug);

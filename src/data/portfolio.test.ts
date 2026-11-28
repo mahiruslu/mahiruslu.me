@@ -19,8 +19,8 @@ describe("portfolio data", () => {
 });
 
 describe("case studies", () => {
-  it("includes descriptive title text for Nimbo, Bulgu, and Kadraj", () => {
-    for (const slug of ["nimbo", "bulgu", "kadraj"]) {
+  it("includes descriptive title text for independent apps", () => {
+    for (const slug of ["marifet", "nimbo", "bulgu", "kadraj"]) {
       const project = caseStudyProjects.find((item) => item.slug === slug);
       expect(project?.caseStudy.titleDescription?.trim(), slug).toBeTruthy();
     }
@@ -43,7 +43,7 @@ describe("case studies", () => {
   });
 
   it("only features projects that have a case study", () => {
-    expect(featuredProjects.length).toBe(5);
+    expect(featuredProjects.map((project) => project.slug)).toContain("marifet");
     for (const project of featuredProjects) {
       expect(project.caseStudy, project.name).toBeDefined();
     }

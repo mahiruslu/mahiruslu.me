@@ -33,8 +33,8 @@ export default function HomePage() {
           <Reveal delay={0.45} className="lg:col-span-7">
             <p className="text-[clamp(1.25rem,2.2vw,1.625rem)] leading-snug text-ink text-pretty">
               Senior Software Developer at Innovance. I build React Native and
-              web products for banking and wallets, and ship my own apps on the
-              side — Nimbo, Bulgu, Kadraj.
+              web products for banking and wallets. My independent apps include
+              Marifet, Nimbo, Bulgu, and Kadraj.
             </p>
           </Reveal>
           <Reveal
