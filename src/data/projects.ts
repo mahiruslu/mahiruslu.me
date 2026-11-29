@@ -37,7 +37,17 @@ const projectList: Project[] = [
       "Short lessons in 17 repair and craft skills, from sewing a hem to soldering a joint. Learners photograph their work to get feedback on a specific step.",
     tags: ["education", "crafts", "diy"],
     technologies: ["React Native", "Expo", "TypeScript", "Supabase"],
-    links: [{ label: "Website", href: "https://marifet.mahiruslu.com/en" }],
+    links: [
+      {
+        label: "App Store",
+        href: "https://apps.apple.com/us/app/marifet-diy-craft-lessons/id6838824468",
+      },
+      {
+        label: "Play Store",
+        href: "https://play.google.com/store/apps/details?id=com.marifet.learn.app",
+      },
+      { label: "Website", href: "https://marifet.mahiruslu.com/en" },
+    ],
     source: "private",
   },
   {
