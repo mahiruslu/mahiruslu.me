@@ -9,11 +9,28 @@ const nextConfig: NextConfig = {
     viewTransition: true,
   },
   async redirects() {
-    return shortLinks.map((link) => ({
-      source: `/${link.slug}`,
-      destination: link.destination,
-      permanent: true,
-    }));
+    return [
+      ...shortLinks.map((link) => ({
+        source: `/${link.slug}`,
+        destination: link.destination,
+        permanent: true,
+      })),
+      {
+        source: "/marifet/indir",
+        destination: "https://marifet.mahiruslu.com/indir",
+        permanent: true,
+      },
+      {
+        source: "/marifet/get",
+        destination: "https://marifet.mahiruslu.com/get",
+        permanent: true,
+      },
+      {
+        source: "/marifet/es/descargar",
+        destination: "https://marifet.mahiruslu.com/es/descargar",
+        permanent: true,
+      },
+    ];
   },
 };
 
